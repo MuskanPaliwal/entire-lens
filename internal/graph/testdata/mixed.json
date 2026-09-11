@@ -1,0 +1,83 @@
+{
+  "base": "4c68dd5b53ffdb7955870cafbbae4d6ef4097905",
+  "head": "0083f834d",
+  "files": [
+    {
+      "path": "CLAUDE.md",
+      "status": "M",
+      "language": "Markdown",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "module",
+          "name": "CLAUDE.md",
+          "before_start_line": 1,
+          "after_start_line": 1,
+          "dependents_count": 0
+        }
+      ]
+    },
+    {
+      "path": "cmd/entire/cli/repo_clone.go",
+      "status": "M",
+      "language": "Go",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "parseNativeCloneRef",
+          "before_start_line": 74,
+          "after_start_line": 85,
+          "dependents_count": 2
+        },
+        {
+          "type": "added",
+          "kind": "function",
+          "name": "invalidCloneRefError",
+          "new_signature": "func invalidCloneRefError(ref string, mirrorErr error) error",
+          "after_start_line": 140,
+          "dependents_count": 2
+        },
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "parseMirrorCloneRef",
+          "before_start_line": 120,
+          "after_start_line": 159,
+          "dependents_count": 5
+        },
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "newRepoCloneCmd",
+          "before_start_line": 132,
+          "after_start_line": 171,
+          "dependents_count": 4
+        }
+      ]
+    },
+    {
+      "path": "cmd/entire/cli/repo_clone_test.go",
+      "status": "M",
+      "language": "Go",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "TestParseNativeCloneRef",
+          "before_start_line": 49,
+          "after_start_line": 49,
+          "dependents_count": 0
+        },
+        {
+          "type": "added",
+          "kind": "function",
+          "name": "TestInvalidCloneRefError",
+          "new_signature": "func TestInvalidCloneRefError(t *testing.T)",
+          "after_start_line": 92,
+          "dependents_count": 0
+        }
+      ]
+    }
+  ]
+}

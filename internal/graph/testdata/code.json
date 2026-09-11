@@ -1,0 +1,67 @@
+{
+  "base": "0083f834d72e75231367d7b80d5d8d5ae39bb272",
+  "head": "55e69b893",
+  "files": [
+    {
+      "path": "cmd/entire/cli/repo_clone.go",
+      "status": "M",
+      "language": "Go",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "invalidCloneRefError",
+          "before_start_line": 140,
+          "after_start_line": 140,
+          "dependents_count": 2
+        }
+      ]
+    },
+    {
+      "path": "cmd/entire/cli/repo_clone_test.go",
+      "status": "M",
+      "language": "Go",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "TestInvalidCloneRefError",
+          "before_start_line": 92,
+          "after_start_line": 92,
+          "dependents_count": 0
+        }
+      ]
+    },
+    {
+      "path": "cmd/entire/cli/repo_mirror_probe.go",
+      "status": "M",
+      "language": "Go",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "parseGitHubURL",
+          "before_start_line": 53,
+          "after_start_line": 53,
+          "dependents_count": 6
+        },
+        {
+          "type": "added",
+          "kind": "function",
+          "name": "parseHostedGitHubURL",
+          "new_signature": "func parseHostedGitHubURL(rawURL string) (owner, repo string, err error)",
+          "after_start_line": 60,
+          "dependents_count": 1
+        },
+        {
+          "type": "added",
+          "kind": "function",
+          "name": "matchGitHubURL",
+          "new_signature": "func matchGitHubURL(rawURL string, res ...*regexp.Regexp) (owner, repo string, err error)",
+          "after_start_line": 64,
+          "dependents_count": 2
+        }
+      ]
+    }
+  ]
+}

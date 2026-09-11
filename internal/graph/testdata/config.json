@@ -1,0 +1,363 @@
+{
+  "base": "ee6d53f3d3398267358e8f9d306267c87a088101",
+  "head": "HEAD",
+  "files": [
+    {
+      "path": ".entire/runners/trail-review-focus.json",
+      "status": "D",
+      "language": "JSON",
+      "changes": [
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "id",
+          "old_signature": "json key id",
+          "before_start_line": 2,
+          "dependents_count": 1610
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "display_name",
+          "old_signature": "json key display_name",
+          "before_start_line": 3,
+          "dependents_count": 16
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "enabled",
+          "old_signature": "json key enabled",
+          "before_start_line": 4,
+          "dependents_count": 417
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "scope",
+          "old_signature": "json key scope",
+          "before_start_line": 5,
+          "dependents_count": 152
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "runtime",
+          "old_signature": "json key runtime",
+          "before_start_line": 6,
+          "dependents_count": 195
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "kind",
+          "old_signature": "json key kind",
+          "before_start_line": 7,
+          "dependents_count": 106
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "agent",
+          "old_signature": "json key agent",
+          "before_start_line": 8,
+          "dependents_count": 2635
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "model",
+          "old_signature": "json key model",
+          "before_start_line": 9,
+          "dependents_count": 445
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "timeout_ms",
+          "old_signature": "json key timeout_ms",
+          "before_start_line": 10,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "sandbox",
+          "old_signature": "json key sandbox",
+          "before_start_line": 11,
+          "dependents_count": 16
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "base_template",
+          "old_signature": "json key base_template",
+          "before_start_line": 12,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "repo_token",
+          "old_signature": "json key repo_token",
+          "before_start_line": 13,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "automation",
+          "old_signature": "json key automation",
+          "before_start_line": 16,
+          "dependents_count": 4
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "prompt",
+          "old_signature": "json key prompt",
+          "before_start_line": 19,
+          "dependents_count": 893
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "template",
+          "old_signature": "json key template",
+          "before_start_line": 20,
+          "dependents_count": 37
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "select",
+          "old_signature": "json key select",
+          "before_start_line": 22,
+          "dependents_count": 132
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "trigger_types",
+          "old_signature": "json key trigger_types",
+          "before_start_line": 23,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "output",
+          "old_signature": "json key output",
+          "before_start_line": 25,
+          "dependents_count": 1012
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "adapter",
+          "old_signature": "json key adapter",
+          "before_start_line": 26,
+          "dependents_count": 14
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "result_type",
+          "old_signature": "json key result_type",
+          "before_start_line": 27,
+          "dependents_count": 1
+        }
+      ]
+    },
+    {
+      "path": "cmd/entire/cli/runner_init_test.go",
+      "status": "M",
+      "language": "Go",
+      "changes": [
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "TestRunnerDefaults_AreValidAndComplete",
+          "before_start_line": 14,
+          "after_start_line": 14,
+          "dependents_count": 0
+        },
+        {
+          "type": "body_changed",
+          "kind": "function",
+          "name": "TestEnsureRunnersPresent_CreatesDefaultsWhenEmpty",
+          "before_start_line": 79,
+          "after_start_line": 78,
+          "dependents_count": 0
+        }
+      ]
+    },
+    {
+      "path": "cmd/entire/cli/runnerdefaults/runners/trail-review-focus.json",
+      "status": "D",
+      "language": "JSON",
+      "changes": [
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "id",
+          "old_signature": "json key id",
+          "before_start_line": 2,
+          "dependents_count": 1610
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "display_name",
+          "old_signature": "json key display_name",
+          "before_start_line": 3,
+          "dependents_count": 16
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "enabled",
+          "old_signature": "json key enabled",
+          "before_start_line": 4,
+          "dependents_count": 417
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "scope",
+          "old_signature": "json key scope",
+          "before_start_line": 5,
+          "dependents_count": 152
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "runtime",
+          "old_signature": "json key runtime",
+          "before_start_line": 6,
+          "dependents_count": 195
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "kind",
+          "old_signature": "json key kind",
+          "before_start_line": 7,
+          "dependents_count": 106
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "agent",
+          "old_signature": "json key agent",
+          "before_start_line": 8,
+          "dependents_count": 2635
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "model",
+          "old_signature": "json key model",
+          "before_start_line": 9,
+          "dependents_count": 445
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "timeout_ms",
+          "old_signature": "json key timeout_ms",
+          "before_start_line": 10,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "sandbox",
+          "old_signature": "json key sandbox",
+          "before_start_line": 11,
+          "dependents_count": 16
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "base_template",
+          "old_signature": "json key base_template",
+          "before_start_line": 12,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "repo_token",
+          "old_signature": "json key repo_token",
+          "before_start_line": 13,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "automation",
+          "old_signature": "json key automation",
+          "before_start_line": 16,
+          "dependents_count": 4
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "prompt",
+          "old_signature": "json key prompt",
+          "before_start_line": 19,
+          "dependents_count": 893
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "template",
+          "old_signature": "json key template",
+          "before_start_line": 20,
+          "dependents_count": 37
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "select",
+          "old_signature": "json key select",
+          "before_start_line": 22,
+          "dependents_count": 132
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "trigger_types",
+          "old_signature": "json key trigger_types",
+          "before_start_line": 23,
+          "dependents_count": 0
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "output",
+          "old_signature": "json key output",
+          "before_start_line": 28,
+          "dependents_count": 1012
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "adapter",
+          "old_signature": "json key adapter",
+          "before_start_line": 29,
+          "dependents_count": 14
+        },
+        {
+          "type": "removed",
+          "kind": "section",
+          "name": "result_type",
+          "old_signature": "json key result_type",
+          "before_start_line": 30,
+          "dependents_count": 1
+        }
+      ]
+    }
+  ]
+}
